@@ -28,7 +28,7 @@ If you'd like to connect or have any questions, please feel free to reach out by
 <a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><img src="assets/link-researchgate.svg" alt="ResearchGate"></a>
 </p>
 
-<p><img src="https://komarev.com/ghpvc/?username=AndreasAvgou&style=flat-square&color=0e7c7b" alt="Profile views"></p>
+<p><img src="https://komarev.com/ghpvc/?username=AndreasAvgou&style=flat-square&color=0270ab" alt="Profile views"></p>
 
 </div>
 
@@ -39,8 +39,8 @@ If you'd like to connect or have any questions, please feel free to reach out by
 <div align="center">
 
 <p>
-<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api?username=AndreasAvgou&show_icons=true&bg_color=0e2432&title_color=5ee6d0&text_color=b4cad2&icon_color=5ee6d0&ring_color=5ee6d0&hide_border=true&border_radius=16" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api/top-langs/?username=AndreasAvgou&layout=compact&bg_color=0e2432&title_color=5ee6d0&text_color=b4cad2&hide_border=true&border_radius=16" alt="Most used languages">
+<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api?username=AndreasAvgou&show_icons=true&bg_color=0b1d3a&title_color=5cc4f5&text_color=bccbe2&icon_color=5cc4f5&ring_color=5cc4f5&hide_border=true&border_radius=16" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api/top-langs/?username=AndreasAvgou&layout=compact&bg_color=0b1d3a&title_color=5cc4f5&text_color=bccbe2&hide_border=true&border_radius=16" alt="Most used languages">
 </p>
 
 <img src="assets/tool-python.svg" alt="Python"> <img src="assets/tool-pytorch.svg" alt="PyTorch"> <img src="assets/tool-tensorflow.svg" alt="TensorFlow"> <img src="assets/tool-jupyter.svg" alt="Jupyter"> <img src="assets/tool-docker.svg" alt="Docker"> <img src="assets/tool-git.svg" alt="Git"><br>
