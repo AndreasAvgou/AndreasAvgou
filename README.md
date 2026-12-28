@@ -1,52 +1,59 @@
+<div align="center">
+
+<a href="https://andreasavgou.github.io/"><img src="assets/banner.svg" width="100%" alt="Andreas Avgoustis, AI/ML Engineer &amp; Researcher. PhD candidate in Informatics, Ionian University. Healthcare AI, computer vision and language."></a>
+
+<a href="https://andreasavgou.github.io/"><img src="assets/link-website.svg" alt="Website"></a>
+<a href="https://www.linkedin.com/in/andreasavgoustis"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a>
+<a href="https://orcid.org/0009-0004-9230-3056"><img src="assets/link-orcid.svg" alt="ORCID"></a>
+<a href="https://www.researchgate.net/profile/Andreas-Avgoustis"><img src="assets/link-researchgate.svg" alt="ResearchGate"></a>
+<a href="mailto:andavgoustis@ionio.gr"><img src="assets/link-email.svg" alt="Email"></a>
+
+</div>
+
+## About me
+
+I am a PhD candidate at the Ionian University and a doctoral researcher at the Bioinformatics & Human Electrophysiology Laboratory (BiHELab). My research is on **visual speech recognition**: reading Greek speech from lip movement, for people who have lost their voice after a tracheostomy or laryngectomy.
+
+I design, train and deploy deep learning models, from CNNs and LSTMs to Transformers and vision-language models, and build the pipelines around them. My published work also covers medical imaging, text simplification and seismic signals.
+
+## Selected projects
 
 <div align="center">
- <img width="1000" height="410" alt="0_F12vyoUtNC6qE-5j" src="https://github.com/user-attachments/assets/cb68aa1f-09b9-4b84-a80d-58bed15db284" />
 
+<a href="https://github.com/AndreasAvgou/Models-and-Applications-for-lip-reading-and-voice-reproduction"><img src="assets/project-lip-reading.svg" alt="Lip Reading &amp; Voice Reproduction: a vision-language model with retrieval and a Greek LLM that recognises speech from lip movement"></a>
+<a href="https://github.com/AndreasAvgou/Single-Cell-RNA-Seq-Classification"><img src="assets/project-rna-seq.svg" alt="Single-Cell RNA-Seq Classification: a joint autoencoder and classifier for brain cell types"></a>
+<a href="https://github.com/AndreasAvgou/Identifying-Earthquakes-in-Low-Cost-Sensor-Signals-Contaminated-with-Vehicular-Noise"><img src="assets/project-earthquakes.svg" alt="Earthquakes in Noisy Sensor Signals: deep networks for low-cost sensor data contaminated with vehicle noise"></a>
+<a href="https://github.com/AndreasAvgou/Optimization-of-healthcare-process-management-using-machine-learning"><img src="assets/project-healthcare.svg" alt="Healthcare Process Optimization: machine learning applied to patient waiting times and healthcare operations"></a>
+<a href="https://github.com/AndreasAvgou/Dermoscopic-Melanoma-Image-Classification"><img src="assets/project-melanoma.svg" alt="Melanoma Image Classification: deep learning on dermoscopic images"></a>
+<a href="https://github.com/AndreasAvgou/Crypto-Analytics-Prediction-Platform"><img src="assets/project-crypto.svg" alt="Crypto Analytics &amp; Prediction: real-time data streaming and time-series prediction"></a>
 
-<h1>
-  Hello there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-  
+[See all projects](https://andreasavgou.github.io/projects.html)
+
 </div>
 
-I am an AI/ML Engineer & Researcher with strong academic foundations, currently pursuing a PhD in Informatics and holding a MSc in Big Data Driven Networked Systems. I am dedicated to translating complex research innovations into production-grade systems that solve real-world challenges.\
-My expertise lies in Deep Learning and Computer Vision, with extensive experience in designing, training, and deploying advanced neural architectures like CNNs, LSTMs, and Transformers. I specialize in building end-to-end ML pipelines and optimizing performance for real-time applications, leveraging a technical stack that includes Python, PyTorch, TensorFlow and Docker.\
-As a published researcher, I have contributed to diverse fields such as medical image analysis, text simplification, and seismology signal processing. My work focuses on large-scale data processing and multimodal learning, specifically for healthcare-focused and real-time systems.\
-If you'd like to connect or have any questions, please feel free to reach out by [opening an issue on my GitHub](https://github.com/AndreasAvgou/AndreasAvgou/issues/new).
+## Publications
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/vLlpbDafjgHystuJ0a/giphy.gif" width="100"/>
+- **Visual Speech Recognition for Enhancing Communication in Post-Tracheostomy Patients**<br>GeNeDis 2026, accepted, in press
+- [**Bridging Linguistic Gaps: Developing a Greek Text Simplification Dataset**](https://doi.org/10.3390/info15080500)<br>Information, 2024
+- [**Optimization of Healthcare Process Management Using Machine Learning**](https://doi.org/10.1007/978-3-031-63211-2_15)<br>AIAI 2024, Springer
+- [**Identifying Earthquakes in Low-Cost Sensor Signals Contaminated with Vehicular Noise**](https://doi.org/10.3390/app131910884)<br>Applied Sciences, 2023
+- [**Applied Deep Learning for Categorizing Dermoscopic Images**](https://doi.org/10.1109/SMAP53521.2021.9610798)<br>IEEE SMAP 2021
+
+## Tools
+
+<div align="center">
+
+<img src="assets/tool-python.svg" alt="Python"> <img src="assets/tool-pytorch.svg" alt="PyTorch"> <img src="assets/tool-tensorflow.svg" alt="TensorFlow"> <img src="assets/tool-jupyter.svg" alt="Jupyter"> <img src="assets/tool-docker.svg" alt="Docker"> <img src="assets/tool-git.svg" alt="Git"> <img src="assets/tool-postgresql.svg" alt="PostgreSQL"> <img src="assets/tool-microsoftsqlserver.svg" alt="Microsoft SQL Server"> <img src="assets/tool-openjdk.svg" alt="Java"> <img src="assets/tool-spring.svg" alt="Spring"> <img src="assets/tool-react.svg" alt="React"> <img src="assets/tool-powershell.svg" alt="PowerShell"> <img src="assets/tool-powerbi.svg" alt="Power BI"> <img src="assets/tool-flutter.svg" alt="Flutter"> <img src="assets/tool-dart.svg" alt="Dart"> <img src="assets/tool-adobepremierepro.svg" alt="Adobe Premiere Pro">
+
 </div>
-<div id="badges" align="center">
-  <a href="(https://www.linkedin.com/in/andreasavgoustis/)">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&style=flat-circle&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
- <img src="https://komarev.com/ghpvc/?username=AndreasAvgou&style=flat-circle&color=red" alt=""/>
-</div>
 
+## GitHub activity
 
-📫 How to reach me: andreas_ker@outlook.com.gr
+<div align="center">
 
-💬 Follow me on [Linkedln](https://www.linkedin.com/in/andreasavgoustis) and [Instagram](https://www.instagram.com/andreasavg1/)
+<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api?username=AndreasAvgou&show_icons=true&bg_color=0b1d3a&title_color=5cc4f5&text_color=bccbe2&icon_color=5cc4f5&ring_color=5cc4f5&hide_border=true&border_radius=16" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats-andreasavgou.vercel.app/api/top-langs/?username=AndreasAvgou&layout=compact&bg_color=0b1d3a&title_color=5cc4f5&text_color=bccbe2&hide_border=true&border_radius=16" alt="Most used languages">
 
-[![Andreas Avgoustis's GitHub stats](https://github-readme-stats-andreasavgou.vercel.app//api?username=AndreasAvgou&show_icons=false&theme=vision-friendly-dark&include_all_commits=false)](https://github.com/AndreasAvgou/github-readme-stats)
-[![Andreas Avgoustis's github top languages](https://github-readme-stats-andreasavgou.vercel.app/api/top-langs/?username=AndreasAvgou&layout=compact&theme=vision-friendly-dark&show_icons=false)](https://github.com/AndreasAvgou/github-readme-stats)
-
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/powershell/powershell-original.svg" title="Powershell" alt="Powershell" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" title="Dart" alt="Dart" width="40" height="40"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg" title="Jypyter" alt="Jupyter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/microsoft/PowerBI-Icons/blob/main/PNG/Power-BI.png" title="PowerBI" alt="PowerBI" width="40" height="40" color ="white"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" title="Microsoft Sql Server" alt="Microsoft Sql Server" width="40" height="40" color ="white"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" title="Postgresql" alt="Postgresql" width="40" height="40" color ="white"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40" color ="white"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40" color ="white"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40" color ="white"/>&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/premierepro/premierepro-original.svg" title="PremierePro" alt="PremierePro" width="40" height="40" color ="white"/>&nbsp;
+<img src="https://komarev.com/ghpvc/?username=AndreasAvgou&style=flat-square&color=0b1d3a" alt="Profile views">
 
 </div>
