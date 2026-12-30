@@ -34,7 +34,7 @@ If you'd like to connect or have any questions, please feel free to reach out by
 
 📫 How to reach me: [andavgoustis@ionio.gr](mailto:andavgoustis@ionio.gr)
 
-💬 Follow me on [LinkedIn](https://www.linkedin.com/in/andreasavgoustis) and [Instagram](https://www.instagram.com/andreasavg1/)
+💬 Follow me on [LinkedIn](https://www.linkedin.com/in/andreasavgoustis)
 
 <div align="center">
 
