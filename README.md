@@ -11,7 +11,7 @@
 
 I am an **AI/ML Engineer & Researcher** with strong academic foundations, currently pursuing a **PhD in Informatics** at the Ionian University and holding an **MSc in Big Data Driven Networked Systems**. I am dedicated to translating complex research innovations into production-grade systems that solve real-world challenges.
 
-My expertise lies in **Deep Learning** and **Computer Vision**, with extensive experience in designing, training, and deploying advanced neural architectures like CNNs, LSTMs, and Transformers. I specialize in building end-to-end ML pipelines and optimizing performance for real-time applications, leveraging a technical stack that includes Python, PyTorch, TensorFlow and Docker.
+My expertise lies in **Deep Learning** and **Computer Vision**, with extensive experience in designing, training, and deploying advanced neural architectures. I specialize in building end-to-end ML pipelines and optimizing performance for real-time applications, leveraging a technical stack that includes Python, PyTorch, TensorFlow and Docker.
 
 As a published researcher, I have contributed to diverse fields such as [medical image analysis](https://doi.org/10.1109/SMAP53521.2021.9610798), [healthcare process management](https://doi.org/10.1007/978-3-031-63211-2_15), [text simplification](https://doi.org/10.3390/info15080500), and [seismology signal processing](https://doi.org/10.3390/app131910884). My doctoral research at BiHELab is on **visual speech recognition**: reading Greek speech from lip movement, for patients who have lost their voice.
 
